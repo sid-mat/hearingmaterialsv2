@@ -12,4 +12,4 @@ Results are written to res_*.json. common.py holds the material physics, sound s
 superquadric geometry and antipodal grasp sampling with mu_min = tan(theta_max).
     python analysis.py      # extra baselines, bootstrap intervals, ECE, matched-attempt trials (uses rows.pkl)
 
-Reproducibility: a clean rerun of every script reproduces all reported numbers exactly (seeds fixed).
+
