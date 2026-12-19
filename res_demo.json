@@ -1,0 +1,24 @@
+{
+ "target": "glass",
+ "bowls": {
+  "glass": {
+   "true_mu": 0.25180601996139035,
+   "p_glass": 0.3815724849700928,
+   "pred_mu": 0.40671053528785706,
+   "pred_sd": 0.08810876954292268
+  },
+  "ceramic": {
+   "true_mu": 0.36473189340895107,
+   "p_glass": 0.006579573731869459,
+   "pred_mu": 0.5033112168312073,
+   "pred_sd": 0.10101251054522281
+  }
+ },
+ "n_grasps": 300,
+ "fixed_accept": 111,
+ "fixed_slip": 91,
+ "sound_accept": 26,
+ "sound_slip": 6,
+ "best_grasp_mu_min": 0.09233558177947998,
+ "best_grasp_P": 0.999820164052177
+}
